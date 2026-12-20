@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookValut</title>
+    <link rel="stylesheet" href="style.css"
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"> 
+    </head>
+<body>
+    
+    <div class="navbar">
+    <h1>BookValut</h1>
+    </div>
+
+
+    <div class="container">
+        <div class="book-container">
+          <h2>Rich dad Poor dad</h2>
+          <h5>Robert</h5><br>
+          <p>Rich Dad Poor Dad teaches that the rich build assets that generate passive income, while the poor and middle class work for money and often mistake liabilities for assets. It contrasts the financial philosophies of Robert Kiyosaki’s two father figures and presents six core lessons on financial literacy, mindset, and wealth-building.</p>
+           <button onclick="deletebook(event)">Delete</button>
+        </div>
+
+<div class="book-container">
+          <h2>Whispers Beneath the Banyan</h2>
+          <h5>Anaya Rao</h5><br>
+          <p>In a quiet village where the ancient banyan tree has stood for centuries, strange whispers begin to echo through its roots—telling secrets no one should know. When young schoolteacher Meera discovers that the voices are connected to a decades-old disappearance, she must unravel the truth before the whispers turn into screams. A haunting tale of memory, mystery, and the thin line between folklore and reality.</p>
+           <button onclick="deletebook(event)">Delete</button>
+        </div>
+
+
+    </div>
+
+    <div class="popup-overlay"></div>
+    <div  class="popup-box">
+  <h2>Add Book</h2>
+  <form>
+    <input type="text" placeholder="Book Title" id="book-title-input"><br><br>
+    <input type="text" placeholder="Book Author" id="book-Author-input"><br><br>
+    <textarea placeholder="short-Description" id="book-description-input"></textarea><br><br>
+    <center>
+    <button id="add">ADD</button><br><br>
+    <button id="cancel">CANCLE</button>
+    </center>
+  </form>
+
+    </div>
+    <button class="add-btn" id="add-popup">+</button>
+    <script src="script.js"></script>
+</body>
+</html>
